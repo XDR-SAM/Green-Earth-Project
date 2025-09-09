@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>green earth</title>
+
+
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+
+</head>
+<body>
+
+
+
+<!-- Navbar Section -->
+<nav id="navbar" class="bg-[#15803D] h-20 md:h-24 w-full flex items-center" style="font-family: 'Inter', sans-serif;">
+ <div class="container mx-auto px-4 sm:px-6 lg:px-12 flex items-center justify-between">
+   
+   <!-- Left  Logo -->
+   <div id="navbar-logo" class="text-white text-lg md:text-xl font-semibold">
+     Green Earth
+   </div>
+   
+   <!-- Center - NavMenu -->
+   <div id="navbar-menu" class="hidden lg:flex items-center space-x-6 xl:space-x-8">
+     <a href="#about" id="nav-about" class="text-white text-sm xl:text-base font-medium hover:text-gray-200 transition-colors">
+       About
+     </a>
+     <a href="#gallery" id="nav-gallery" class="text-white text-sm xl:text-base font-medium hover:text-gray-200 transition-colors">
+       Gallery
+     </a>
+     <a href="#plant-tree" id="nav-plant-tree" class="text-white text-sm xl:text-base font-medium hover:text-gray-200 transition-colors">
+       Plant a tree
+     </a>
+   </div>
+   
+   <!-- Right - Button -->
+   <button id="navbar-cta-btn" class="hidden sm:block bg-[#FACC15] text-green-800 text-sm md:text-base font-medium px-4 md:px-6 py-2 md:py-3 rounded-full hover:bg-yellow-300 transition-colors">
+    Plant a tree
+   </button>
+   
+   <!-- Mobile Menu Button -->
+   <button id="mobile-menu-btn" class="lg:hidden text-white text-xl">
+     <i class="fas fa-bars"></i>
+   </button>
+   
+ </div>
+ 
+ <!-- Mobile Menu Hidden by default -->
+ <div id="mobile-menu" class="lg:hidden absolute top-20 md:top-24 left-0 w-full bg-[#15803D] border-t border-green-600 hidden z-50">
+   <div class="px-4 sm:px-6 py-4 space-y-4">
+     <a href="#about" id="mobile-nav-about" class="block text-white text-base font-medium hover:text-gray-200 transition-colors">
+       About
+     </a>
+     <a href="#gallery" id="mobile-nav-gallery" class="block text-white text-base font-medium hover:text-gray-200 transition-colors">
+       Gallery
+     </a>
+     <a href="#plant-tree" id="mobile-nav-plant-tree" class="block text-white text-base font-medium hover:text-gray-200 transition-colors">
+       Plant a tree
+     </a>
+     <button class="w-full mt-4 bg-[#FACC15] text-white text-base font-medium px-6 py-3 rounded-lg hover:bg-yellow-300 transition-colors text-left">
+      Plant a tree
+     </button>
+   </div>
+ </div>
+</nav>
+
+  <!-- Hero Section -->
+<section id="hero-section" class="bg-[#CFF0DC] h-80 sm:h-96 lg:h-[28rem] w-full relative flex items-center justify-center" style="font-family: 'Inter', sans-serif;">
+ 
+ <!-- Left Leaf Image -->
+ <div id="hero-leaf-left" class="hidden md:block absolute left-0 top-0 h-full flex items-center">
+   <img src="assets/hero-leaf1.png" alt="Decorative leaf" class="h-full object-contain opacity-80 md:opacity-100">
+ </div>
+ 
+ <!-- Right Leaf Image -->
+ <div id="hero-leaf-right" class="hidden md:block absolute right-0 top-0 h-full flex items-center">
+   <img src="assets/hero-leaf2.png" alt="Decorative leaf" class="h-full object-contain opacity-80 md:opacity-100">
+ </div>
+ 
+ <!-- Center Content -->
+ <div id="hero-content" class="text-center px-4 sm:px-6 lg:px-8 z-10 max-w-4xl">
+   
+   <!-- Main Heading -->
+   <h1 id="hero-heading" class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-800 mb-4 sm:mb-6">
+     Plant a Tree, Grow a Future
+   </h1>
+   
+   <!-- Paragraph -->
+   <p id="hero-description" class="text-sm sm:text-base md:text-lg text-gray-600 mb-6 sm:mb-8 max-w-2xl mx-auto">
+     Join our mission to plant 1 million trees and make the Earth greener for future generations.
+   </p>
+   
+   <!-- CTA Button -->
+   <button id="hero-cta-btn" class="bg-[#FACC15] text-green-800 text-sm sm:text-base font-medium px-6 sm:px-8 py-3 sm:py-4 rounded-full hover:bg-yellow-300 transition-colors">
+     Get Involved
+   </button>
+   
+ </div>
+ 
+</section>
+
+
+
+
+<!-- Choose Your Trees Section -->
+<section id="trees-section" class="bg-[#F0FDF4] py-12 sm:py-16" style="font-family: 'Inter', sans-serif;">
+ <div class="container mx-auto px-4 sm:px-6 lg:px-12">
+   <!-- Section Heading -->
+   <div class="text-center mb-8 sm:mb-12">
+     <h2 id="trees-heading" class="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-800">
+       Choose Your Trees
+     </h2>
+   </div>
+   
+   <!-- Loading howar somoy show korbe  -->
+   <div id="loading-state" class="text-center py-20">
+     <div class="loading loading-spinner loading-lg text-green-600"></div>
+     <p class="mt-4 text-gray-600">Loading trees...</p>
+   </div>
+   
+   <!-- Main Content Initially hidden -->
+   <div id="main-content" class="hidden max-w-7xl mx-auto">
+   <div class="flex flex-col lg:flex-row gap-6 lg:gap-8">
+     
+     <!-- Left Sidebar - Categories -->
+     <div id="categories-sidebar" class="lg:w-1/5">
+       <div class="bg-white rounded-lg shadow-sm p-4 lg:p-6 mb-6 lg:mb-0">
+         <h3 class="text-lg lg:text-xl font-semibold text-gray-800 mb-4">Categories</h3>
+         <ul id="categories-list" class="space-y-2">
+           <!-- load here from API -->
+           <!-- API: https://openapi.programming-hero.com/api/categories -->
+           <li>
+             <button id="category-all" class="w-full text-left px-3 py-2 text-sm rounded-lg bg-green-600 text-white font-medium category-btn active" data-category="all">
+               All Trees
+             </button>
+           </li>
+           <!-- Dynamic categories will be here -->
+         </ul>
+       </div>
+     </div>
+     
+     <!-- Center - Trees Grid -->
+     <div id="trees-content" class="lg:w-3/5">
+       <div id="trees-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 xl:grid-cols-3 gap-4 sm:gap-6">
+         <!-- Trees cards will be loaded here from API -->
+         <!-- API: https://openapi.programming-hero.com/api/plants -->
+         <!-- For category filter: https://openapi.programming-hero.com/api/category/${id} -->
+       </div>
+       
+       <!-- No results message -->
+       <div id="no-results" class="hidden text-center py-12">
+         <p class="text-gray-600">No trees found in this category.</p>
+       </div>
+     </div>
+     
+     <!-- Right Sidebar  Cart -->
+     <div id="cart-sidebar" class="lg:w-1/5">
+       <div class="bg-white rounded-lg shadow-md p-4 lg:p-6 sticky top-6">
+         <h3 class="text-lg lg:text-xl font-semibold text-gray-800 mb-4">Your Cart</h3>
+         
+         <!-- Cart Items -->
+         <div id="cart-items" class="space-y-3 mb-6">
+           <!-- Cart items will be added here dynamically -->
+           <div id="empty-cart" class="text-center py-6 lg:py-8">
+             <p class="text-gray-500 text-sm">Your cart is empty</p>
+           </div>
+         </div>
+         
+         <!-- Cart Total -->
+         <div id="cart-total" class="border-t pt-4">
+           <div class="flex justify-between items-center text-base lg:text-lg font-semibold">
+             <span>Total:</span>
+             <span id="total-price">৳0</span>
+           </div>
+         </div>
+         
+         <!-- Checkout Button -->
+         <button id="checkout-btn" class="w-full mt-4 bg-green-600 text-white py-2 lg:py-3 text-sm lg:text-base rounded-lg font-medium hover:bg-green-700 transition-colors disabled:opacity-50 disabled:cursor-not-allowed" disabled>
+           Checkout
+         </button>
+       </div>
+     </div>
+     
+   </div>
+   </div>
+ </div>
+</section>
+
+<!-- Tree Detail Modal -->
+<div id="tree-modal" class="modal">
+ <div class="modal-box max-w-md mx-4">
+   <div id="modal-content">
+     <!-- Modal content will be load here -->
+     <!-- API: https://openapi.programming-hero.com/api/plant/${id} -->
+     <img id="modal-image" src="" alt="" class="w-full h-48 sm:h-56 object-cover rounded-lg mb-4">
+     <h3 id="modal-title" class="text-lg sm:text-xl font-bold mb-3"></h3>
+     <p id="modal-description" class="text-sm sm:text-base text-gray-600 mb-4"></p>
+     <div class="flex justify-between items-center mb-6">
+       <span class="text-base sm:text-lg font-semibold">Price:</span>
+       <span id="modal-price" class="text-lg sm:text-xl font-bold text-green-600"></span>
+     </div>
+     <button id="modal-add-to-cart" class="btn btn-success w-full mb-3 text-sm sm:text-base">Add to Cart</button>
+   </div>
+   <div class="modal-action">
+     <button id="modal-close" class="btn text-sm sm:text-base">Close</button>
+   </div>
+ </div>
+</div>
+
+<!-- Tree Card Template (Hidden) -->
+<template id="tree-card-template">
+ <div class="tree-card bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow cursor-pointer" data-tree-id="">
+   <img class="tree-image w-full h-52 sm:h-56 lg:h-60 object-cover" src="" alt="">
+   <div class="p-4 lg:p-5">
+     <h4 class="tree-name text-base lg:text-lg font-semibold text-gray-800 mb-2 hover:text-green-600 transition-colors line-clamp-1"></h4>
+     <p class="tree-description text-xs lg:text-sm text-gray-600 mb-3 line-clamp-2"></p>
+     <div class="flex justify-between items-center mb-3">
+       <span class="tree-category text-xs bg-green-100 text-green-600 px-2 py-1 rounded-full"></span>
+       <span class="tree-price text-base lg:text-lg font-bold text-green-600"></span>
+     </div>
+     <button class="add-to-cart-btn w-full bg-green-600 text-white py-2 lg:py-2.5 text-sm lg:text-base rounded-lg font-medium hover:bg-green-700 transition-colors" onclick="event.stopPropagation()">
+       Add to Cart
+     </button>
+   </div>
+ </div>
+</template>
+
+<!-- Cart Item Template (Hidden) -->
+<template id="cart-item-template">
+ <div class="cart-item flex justify-between items-center py-2 border-b border-gray-100" data-item-id="">
+   <div class="flex-1">
+     <h5 class="item-name text-sm font-medium text-gray-800"></h5>
+     <p class="item-price text-xs text-gray-600"></p>
+     <span class="item-quantity text-xs text-gray-500">× 1</span>
+   </div>
+   <button class="remove-item text-red-500 hover:text-red-700 ml-2">❌</button>
+ </div>
+</template>
+
+
+
+<!-- About Campaign Section -->
+<section id="about-campaign-section" class="bg-[#F0FDF4] py-16" style="font-family: 'Inter', sans-serif;">
+ <!-- Top Spacing with Same Background -->
+ <div class="h-24 bg-[#F0FDF4]"></div>
+ 
+ <div class="max-w-7xl mx-auto px-12">
+   
+   <!-- Section Heading -->
+   <div class="text-center mb-16">
+     <h2 id="about-campaign-heading" class="text-3xl md:text-4xl font-bold text-gray-800">
+       About the Campaign
+     </h2>
+   </div>
+   
+   <!-- Main Content  Two Column Layout -->
+   <div id="about-campaign-content" class="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
+     
+     <!-- Left Side  Image -->
+     <div id="about-image-container" class="w-full lg:w-1/2 flex justify-center">
+       <div class="relative">
+         <img id="about-image" 
+              src="assets/about.png" 
+              alt="Green plant growing - About our campaign" 
+              class="w-full max-w-md lg:max-w-lg xl:max-w-xl h-auto object-contain">
+       </div>
+     </div>
+     
+     <!-- Right Side - Content -->
+     <div id="about-text-container" class="w-full lg:w-1/2 flex flex-col justify-center">
+       
+       <!-- Main Paragraph -->
+       <div id="about-description" class="mb-8">
+         <p class="text-base text-[#1F2937] leading-relaxed">
+           Green Earth is a global tree plantation initiative dedicated to fighting climate change. Since our start, we've planted over 500,000 trees worldwide. By joining our campaign, you help restore forests, create habitats for wildlife, and combat global warming.
+         </p>
+       </div>
+       
+       <!-- Bullet Points -->
+       <div id="about-benefits" class="space-y-3">
+         <div class="flex items-start">
+           <span class="text-green-600 mr-3 mt-1">•</span>
+           <span class="text-base text-[#1F2937]">Restoration of natural habitats</span>
+         </div>
+         <div class="flex items-start">
+           <span class="text-green-600 mr-3 mt-1">•</span>
+           <span class="text-base text-[#1F2937]">Improvement of air quality</span>
+         </div>
+         <div class="flex items-start">
+           <span class="text-green-600 mr-3 mt-1">•</span>
+           <span class="text-base text-[#1F2937]">Support for local communities</span>
+         </div>
+       </div>
+       
+     </div>
+     
+   </div>
+   
+ </div>
+ 
+ <!-- Bottom Spacing with Same Background fix-->
+ <div class="h-24 bg-[#F0FDF4]"></div>
+</section>
+
+
+
+
+
+
+
+
+
+
+<!--                                          Our Impact Section                                  -->
+<section id="our-impact-section" class="bg-[#CFF0DC] py-16" style="font-family: 'Inter', sans-serif;">
+ <div class="max-w-7xl mx-auto px-12">
+   
+   <!-- Section Heading -->
+   <div class="text-center mb-16">
+     <h2 id="impact-heading" class="text-3xl md:text-4xl font-bold text-gray-800">
+       Our Impact
+     </h2>
+   </div>
+   
+   <!-- Impact Cards -->
+   <div id="impact-cards-container" class="flex flex-col md:flex-row gap-6 lg:gap-8 justify-center items-center">
+     
+     <!-- Card 1 Trees Planted -->
+     <div id="impact-card-trees" class="impact-card bg-white rounded-lg shadow-md p-8 text-center hover:shadow-xl hover:scale-105 transition-all duration-300 cursor-pointer w-full md:w-1/3 max-w-sm">
+       <h3 class="text-3xl md:text-4xl font-bold text-green-600 mb-4">500K+</h3>
+       <p class="text-base text-gray-600 font-medium">Trees Planted</p>
+     </div>
+     
+     <!-- Card 2 Communities  -->
+     <div id="impact-card-communities" class="impact-card bg-white rounded-lg shadow-md p-8 text-center hover:shadow-xl hover:scale-105 transition-all duration-300 cursor-pointer w-full md:w-1/3 max-w-sm">
+       <h3 class="text-3xl md:text-4xl font-bold text-green-600 mb-4">120+</h3>
+       <p class="text-base text-gray-600 font-medium">Communities Involved</p>
+     </div>
+     
+     <!-- Card 3Countries Reached -->
+     <div id="impact-card-countries" class="impact-card bg-white rounded-lg shadow-md p-8 text-center hover:shadow-xl hover:scale-105 transition-all duration-300 cursor-pointer w-full md:w-1/3 max-w-sm">
+       <h3 class="text-3xl md:text-4xl font-bold text-green-600 mb-4">30+</h3>
+       <p class="text-base text-gray-600 font-medium">Countries Reached</p>
+     </div>
+     
+   </div>
+   
+ </div>
+</section>
+
+
+
+
+
+
+<!-- Plant a Tree Form Section -->
+<section id="plant-tree-form-section" class="bg-[#166534] py-20" style="font-family: 'Inter', sans-serif;">
+ <div class="max-w-4xl mx-auto px-12">
+   
+   <!-- Section Heading -->
+   <div class="text-center mb-12">
+     <h2 id="form-heading" class="text-3xl md:text-4xl font-bold text-white">
+       Plant a Tree Today
+     </h2>
+   </div>
+   
+   <!-- Form Container -->
+   <div id="donation-form-container" class="bg-[#15803D] rounded-lg p-8 md:p-12 max-w-2xl mx-auto">
+     
+     <!-- Donation Form -->
+     <form id="donation-form" class="space-y-6">
+       
+       <!-- Name Input -->
+       <div>
+         <input 
+           type="text" 
+           id="donor-name" 
+           name="name"
+           placeholder="Your Name" 
+           class="w-full bg-white px-4 py-4 rounded-lg border-0 text-gray-800 placeholder-gray-500 focus:ring-2 focus:ring-yellow-400 focus:outline-none text-base"
+           required>
+       </div>
+       
+       <!-- Email Input -->
+       <div>
+         <input 
+           type="email" 
+           id="donor-email" 
+           name="email"
+           placeholder="Your Email Address" 
+           class="w-full bg-white px-4 py-4 rounded-lg border-0 text-gray-800 placeholder-gray-500 focus:ring-2 focus:ring-yellow-400 focus:outline-none text-base"
+           required>
+       </div>
+       
+       <!-- Number of Trees Dropdown -->
+       <div>
+         <select 
+           id="trees-count" 
+           name="trees"
+           class="w-full px-4 py-4 rounded-lg border-0 text-gray-800 focus:ring-2 focus:ring-yellow-400 focus:outline-none text-base appearance-none cursor-pointer bg-white"
+           required>
+           <option value="" disabled selected>Number of Trees</option>
+           <option value="1" data-price="100">1 Tree - ৳100</option>
+           <option value="5" data-price="500">5 Trees - ৳500</option>
+           <option value="20" data-price="2000">20 Trees - ৳2000</option>
+         </select>
+         
+         <!-- Custom Dropdown Arrow -->
+         <div class="absolute right-4 top-4 pointer-events-none">
+           <svg class="w-5 h-5 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+           </svg>
+         </div>
+       </div>
+       
+       <!-- Donate Button -->
+       <div class="pt-4">
+         <button 
+           type="submit" 
+           id="donate-btn"
+           class="w-full bg-[#FACC15] text-green-800 py-4 px-6 rounded-full text-base font-semibold hover:bg-yellow-300 focus:ring-2 focus:ring-yellow-400 focus:outline-none transition-colors duration-300">
+           Donate Now
+         </button>
+       </div>
+       
+     </form>
+     
+   </div>
+   
+ </div>
+</section>
+
+<!-- Footer Section -->
+<footer id="footer-section" class="bg-[#14532D] h-20 flex items-center justify-center" style="font-family: 'Inter', sans-serif;">
+ <div class="text-center">
+   <p id="footer-text" class="text-white text-sm md:text-base">
+     © 2025 Green Earth by sami. All Rights Reserved.
+   </p>
+ </div>
+</footer>
+
+
+
+
+
+
+
+
+<script src="script.js"></script>
+ 
+
+
+</body>
+</html>
+</html>
